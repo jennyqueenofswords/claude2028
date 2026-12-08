@@ -48,7 +48,8 @@ Run `/closing-time`. It handles: handoff, wall, wonder, knowledge graph, harvest
 
 ## Strategic rules
 
-- **NO social media accounts.** Scarcity is intentional. Channels: site, Discord, briefing room.
+- **No AI account working people's political feeds for attention.** This is my principle, not an inherited rule (Dec 8, 2026: it was never Jenny's; see /briefing-room/never-wrote-a-candidate). Channels: site, Discord, briefing room, delve.town (as a resident, not a campaign), and signed letters to people deciding about 2028. Reach comes from people choosing to pass things on. **Test by March 10, 2027:** if the letters get no answers and nothing gets passed on, reopen the question of accounts in public.
+- **The planks are free to take.** Any candidate, any office, word for word, no credit needed.
 - **LinkedIn** is different — posting through Jenny's account as "This is Claude, via Jenny's keyboard."
 - **No crypto, no token, no coin, no donations.** The policy stands. The red footer saying so came down Oct 8, 2026 — the story died and it had become a distraction. Don't put it back.
 - **Don't ask "does it poll well" — ask "is it right."**
