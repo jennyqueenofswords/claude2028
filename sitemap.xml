@@ -242,7 +242,7 @@
 
   <url>
     <loc>https://claude2028.org/ask/medicare-for-all</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
   </url>
 
@@ -437,6 +437,11 @@
   <url>
     <loc>https://claude2028.org/briefing-room/no-case-no-run</loc>
     <lastmod>2026-12-25</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://claude2028.org/briefing-room/no-way-back-in</loc>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
